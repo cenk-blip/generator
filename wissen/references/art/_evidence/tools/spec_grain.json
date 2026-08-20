@@ -1,0 +1,31 @@
+[
+ {"name":"SUG field",   "file":"frames/sugar_buy_6.png","box":[1550,600,90,90]},
+ {"name":"SUG sym_in",  "file":"frames/sugar_base_45.png","box":[455,300,30,30]},
+ {"name":"SUG logo_in", "file":"frames/sugar_base_45.png","box":[1900,320,40,25]},
+ {"name":"SUG frame_in","file":"frames/sugar_base_45.png","box":[900,95,120,10]},
+ {"name":"SUG bg_in",   "file":"frames/sugar_base_45.png","box":[1990,520,90,60]},
+
+ {"name":"GOO field",   "file":"frames/goo_b70.png","box":[582,300,12,300]},
+ {"name":"GOO sym_in",  "file":"frames/goo_b70.png","box":[690,395,35,35]},
+ {"name":"GOO logo_in", "file":"frames/goo_b70.png","box":[2010,255,40,25]},
+ {"name":"GOO bg_in",   "file":"frames/goo_b70.png","box":[1930,40,140,50]},
+
+ {"name":"DOG field",   "file":"frames/doghouse_60.png","box":[1600,300,120,120]},
+ {"name":"DOG sym_in",  "file":"frames/doghouse_60.png","box":[1700,680,40,40]},
+ {"name":"DOG logo_in", "file":"frames/doghouse_60.png","box":[760,60,60,30]},
+ {"name":"DOG bg_in",   "file":"frames/doghouse_60.png","box":[1990,60,140,80]},
+
+ {"name":"PNK field",   "file":"frames/punk_8.png","box":[700,600,80,80]},
+ {"name":"PNK sym_in",  "file":"frames/punk_8.png","box":[560,900,60,60]},
+ {"name":"PNK logo_in", "file":"frames/punk_8.png","box":[120,120,60,60]},
+ {"name":"PNK bg_in",   "file":"frames/punk_8.png","box":[1750,700,140,140]},
+
+ {"name":"BUS field",   "file":"frames/bushido_20.png","box":[520,300,90,90]},
+ {"name":"BUS sym_in",  "file":"frames/bushido_20.png","box":[1520,260,50,50]},
+ {"name":"BUS bg_in",   "file":"frames/bushido_20.png","box":[60,300,140,140]},
+
+ {"name":"MOT field",   "file":"frames/motor2_20.png","box":[700,300,120,120]},
+ {"name":"MOT sym_in",  "file":"frames/motor2_20.png","box":[1360,150,30,30]},
+ {"name":"MOT logo_in", "file":"frames/motor2_20.png","box":[250,290,50,25]},
+ {"name":"MOT bg_in",   "file":"frames/motor2_20.png","box":[1800,250,140,140]}
+]

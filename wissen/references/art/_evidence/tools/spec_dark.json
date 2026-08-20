@@ -1,0 +1,10 @@
+[
+ {"name":"SugarRush",  "file":"frames/sugar_base_45.png","box":[300,20,1420,1000]},
+ {"name":"GatesOlymp", "file":"frames/goo_b70.png",      "box":[300,60,1420,1000]},
+ {"name":"ZeusHades",  "file":"frames/zeus_40.png",      "box":[400,20,1250,990]},
+ {"name":"DogHouse",   "file":"frames/doghouse_60.png",  "box":[230,20,1600,1030]},
+ {"name":"Bushido",    "file":"frames/bushido_20.png",   "box":[390,50,1290,1080]},
+ {"name":"MotorWays",  "file":"frames/motor2_20.png",    "box":[480,60,1090,930]},
+ {"name":"PunkRocker", "file":"frames/punk_8.png",       "box":[460,130,1130,970]},
+ {"name":"Hazakura",   "file":"frames/hazak_55.png",     "box":[400,80,1300,1000]}
+]

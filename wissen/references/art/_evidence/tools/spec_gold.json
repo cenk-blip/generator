@@ -1,0 +1,7 @@
+[
+ {"name":"GOO frame gold", "file":"frames/goo_b70.png","box":[318,78,44,44]},
+ {"name":"GOO sym gold",   "file":"frames/goo_b70.png","box":[430,150,44,44]},
+ {"name":"GOO card gold",  "file":"frames/goo_b70.png","box":[100,366,60,22]},
+ {"name":"GOO logo gold",  "file":"frames/goo_b70.png","box":[2000,178,50,26]},
+ {"name":"GOO hex gold",   "file":"frames/goo_b70.png","box":[690,400,40,30]}
+]

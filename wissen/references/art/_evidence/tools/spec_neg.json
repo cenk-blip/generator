@@ -1,0 +1,8 @@
+[
+ {"name":"PNK sym punk",  "file":"frames/punk_25.png","box":[676,254,169,243]},
+ {"name":"PNK buycard",   "file":"frames/punk_25.png","box":[951,476,370,190]},
+ {"name":"PNK logo",      "file":"frames/punk_25.png","box":[60,80,380,300]},
+ {"name":"PNK bg wall",   "file":"frames/punk_25.png","box":[1700,300,340,340]},
+ {"name":"PNK UIpill",    "file":"frames/punk_25.png","box":[1160,392,320,46]},
+ {"name":"PNK UIclose",   "file":"frames/punk_25.png","box":[1610,375,80,80]}
+]

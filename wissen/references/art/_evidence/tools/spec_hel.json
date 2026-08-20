@@ -1,0 +1,14 @@
+[
+ {"name":"Gitterzone gesamt","file":"hel_base.png","box":[300,60,600,440]},
+ {"name":"Zelle Backing dunkel","file":"hel_base.png","box":[318,120,26,26]},
+ {"name":"Rahmen Holzbalken","file":"hel_base.png","box":[320,165,500,14]},
+ {"name":"Rahmen Pfosten links","file":"hel_base.png","box":[272,120,22,300]},
+ {"name":"Hintergrund Buecherregal","file":"hel_base.png","box":[30,250,210,240]},
+ {"name":"Hintergrund Steinbogen re","file":"hel_base.png","box":[1090,120,80,220]},
+ {"name":"Logo Holzschild","file":"hel_base.png","box":[40,100,220,120]},
+ {"name":"Symbol Buch rot","file":"hel_base.png","box":[318,80,72,72]},
+ {"name":"Symbol Gem blau 10","file":"hel_base.png","box":[512,78,66,72]},
+ {"name":"Symbol Schaedel violett","file":"hel_base.png","box":[415,78,72,72]},
+ {"name":"Runenleiste rot oben","file":"hel_base.png","box":[318,66,72,9]},
+ {"name":"Charakter Hel rechts","file":"hel_base.png","box":[960,300,180,280]}
+]

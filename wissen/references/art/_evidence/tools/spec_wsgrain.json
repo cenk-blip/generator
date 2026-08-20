@@ -1,0 +1,12 @@
+[
+ {"name":"WS0 lossless sky","file":"loss/ws0.png","box":[700,80,120,60]},
+ {"name":"WS0 lossless grass","file":"loss/ws0.png","box":[900,900,300,150]},
+ {"name":"WS0 lossless hay","file":"loss/ws0.png","box":[60,240,120,100]},
+ {"name":"WS0 lossless card_in","file":"loss/ws0.png","box":[420,700,90,60]},
+ {"name":"WS0 lossless logo_in","file":"loss/ws0.png","box":[1010,80,40,40]},
+ {"name":"WS264 sky","file":"ws/ws_30.png","box":[1420,50,120,60]},
+ {"name":"WS264 grass","file":"ws/ws_30.png","box":[1750,900,150,60]},
+ {"name":"WS264 hay","file":"ws/ws_30.png","box":[60,300,120,100]},
+ {"name":"WS264 field_in","file":"ws/ws_30.png","box":[1270,760,100,35]},
+ {"name":"WS264 logo_in","file":"ws/ws_30.png","box":[960,80,40,30]}
+]

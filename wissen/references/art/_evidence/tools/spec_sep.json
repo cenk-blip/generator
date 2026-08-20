@@ -1,0 +1,15 @@
+[
+ {"name":"SUG bear",  "file":"frames/sugar_base_45.png","box":[425,262,105,120],"field":[1550,600,80,80]},
+ {"name":"SUG lolli", "file":"frames/sugar_base_45.png","box":[428,115,110,110],"field":[1550,180,80,80]},
+ {"name":"SUG star",  "file":"frames/sugar_base_45.png","box":[1030,530,110,110],"field":[1550,530,80,80]},
+ {"name":"GOO hex",   "file":"frames/goo_b70.png","box":[650,350,130,130],"field":[582,300,12,300]},
+ {"name":"GOO ring",  "file":"frames/goo_b70.png","box":[1196,329,175,154],"field":[582,300,12,300]},
+ {"name":"DOG K",     "file":"frames/doghouse_60.png","box":[1670,620,170,160],"field":[1600,300,120,120]},
+ {"name":"DOG A",     "file":"frames/doghouse_60.png","box":[1160,300,150,150],"field":[1600,300,120,120]},
+ {"name":"DOG 10",    "file":"frames/doghouse_60.png","box":[1210,830,180,140],"field":[1600,300,120,120]},
+ {"name":"ZEU K",     "file":"frames/zeus_40.png","box":[1010,500,160,170],"field":[1090,700,80,80]},
+ {"name":"ZEU cup",   "file":"frames/zeus_40.png","box":[530,110,160,160],"field":[1090,700,80,80]},
+ {"name":"BUS K",     "file":"frames/bushido_20.png","box":[1460,200,170,170],"field":[520,300,90,90]},
+ {"name":"MOT Q",     "file":"frames/motor2_20.png","box":[1315,100,160,160],"field":[700,300,120,120]},
+ {"name":"MOT A",     "file":"frames/motor2_20.png","box":[1330,550,140,170],"field":[700,300,120,120]}
+]

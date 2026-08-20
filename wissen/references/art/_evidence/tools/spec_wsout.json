@@ -1,0 +1,9 @@
+[
+ {"name":"sym_tomato","file":"ws/ws_30.png","box":[672,520,250,190],"axis":"row","size":250},
+ {"name":"sym_K","file":"ws/ws_30.png","box":[455,525,190,190],"axis":"row","size":190},
+ {"name":"sym_corn","file":"ws/ws_30.png","box":[1185,300,230,175],"axis":"row","size":230},
+ {"name":"sym_can","file":"ws/ws_30.png","box":[930,235,240,200],"axis":"row","size":240},
+ {"name":"sym_J","file":"ws/ws_30.png","box":[1200,520,220,190],"axis":"row","size":220},
+ {"name":"buy_bonus","file":"ws/ws_30.png","box":[255,1050,220,90],"axis":"col","size":90},
+ {"name":"logo","file":"ws/ws_30.png","box":[900,45,300,170],"axis":"row","size":300}
+]

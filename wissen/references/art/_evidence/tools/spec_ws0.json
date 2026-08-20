@@ -1,0 +1,11 @@
+[
+ {"name":"card1","file":"loss/ws0.png","box":[330,330,420,540]},
+ {"name":"card2","file":"loss/ws0.png","box":[860,330,440,530]},
+ {"name":"card3","file":"loss/ws0.png","box":[1400,330,410,530]},
+ {"name":"logo_colorful","file":"loss/ws0.png","box":[960,50,380,140]},
+ {"name":"bg_sky","file":"loss/ws0.png","box":[760,60,140,120]},
+ {"name":"bg_barn","file":"loss/ws0.png","box":[1240,200,320,200]},
+ {"name":"bg_hay","file":"loss/ws0.png","box":[40,220,200,180]},
+ {"name":"bg_fence","file":"loss/ws0.png","box":[120,660,200,180]},
+ {"name":"bg_grass","file":"loss/ws0.png","box":[900,900,300,150]}
+]

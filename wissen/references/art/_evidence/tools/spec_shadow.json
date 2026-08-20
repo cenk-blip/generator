@@ -1,0 +1,7 @@
+[
+ {"name":"SUG bear_red", "file":"frames/sugar_base_45.png","box":[420,255,130,145],"field":[1481,494,120,120]},
+ {"name":"SUG lolli",    "file":"frames/sugar_base_45.png","box":[420,110,140,140],"field":[1481,494,120,120]},
+ {"name":"SUG star",     "file":"frames/sugar_base_45.png","box":[1020,520,140,140],"field":[1481,494,120,120]},
+ {"name":"SUG heart",    "file":"frames/sugar_base_45.png","box":[1390,400,165,145],"field":[1481,494,120,120]},
+ {"name":"SUG bear_pur", "file":"frames/sugar_base_45.png","box":[1000,110,140,150],"field":[1481,494,120,120]}
+]

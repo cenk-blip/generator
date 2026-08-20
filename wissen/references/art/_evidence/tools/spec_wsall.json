@@ -1,0 +1,17 @@
+[
+ {"name":"logo","file":"ws/ws_30.png","box":[900,45,300,170]},
+ {"name":"frame_red","file":"ws/ws_30.png","box":[340,400,45,300]},
+ {"name":"frame_post","file":"ws/ws_30.png","box":[385,300,50,300]},
+ {"name":"frame_roof","file":"ws/ws_30.png","box":[600,120,500,55]},
+ {"name":"reelfield","file":"ws/ws_30.png","box":[1250,755,150,45]},
+ {"name":"buy_bonus","file":"ws/ws_30.png","box":[255,1050,220,90]},
+ {"name":"bg_sky","file":"ws/ws_30.png","box":[1400,40,200,90]},
+ {"name":"bg_hay","file":"ws/ws_30.png","box":[40,270,200,180]},
+ {"name":"bg_leaf","file":"ws/ws_30.png","box":[30,20,240,180]},
+ {"name":"bg_grass","file":"ws/ws_30.png","box":[1700,880,240,90]},
+ {"name":"sym_tomato","file":"ws/ws_30.png","box":[680,520,240,180]},
+ {"name":"sym_K","file":"ws/ws_30.png","box":[455,525,190,190]},
+ {"name":"sym_corn","file":"ws/ws_30.png","box":[1190,310,220,160]},
+ {"name":"sym_can","file":"ws/ws_30.png","box":[930,235,240,200]},
+ {"name":"scene","file":"ws/ws_30.png","box":[380,110,1560,900]}
+]

@@ -1,0 +1,17 @@
+[
+ {"name":"SUG bear_red", "file":"frames/sugar_base_45.png","box":[425,262,105,120]},
+ {"name":"SUG heart",    "file":"frames/sugar_base_45.png","box":[1395,405,140,120]},
+ {"name":"SUG lolli",    "file":"frames/sugar_base_45.png","box":[428,115,110,110]},
+ {"name":"SUG star",     "file":"frames/sugar_base_45.png","box":[1030,530,110,110]},
+ {"name":"SUG bear_pur", "file":"frames/sugar_base_45.png","box":[1010,120,110,120]},
+ {"name":"SUG logo1000", "file":"frames/sugar_base_45.png","box":[1885,290,280,100]},
+ {"name":"SUG buybtn_rd","file":"frames/sugar_base_45.png","box":[66,88,214,132]},
+ {"name":"SUG framepipe","file":"frames/sugar_base_45.png","box":[320,60,90,120]},
+ {"name":"DOG Q",        "file":"frames/doghouse_60.png","box":[395,480,125,130]},
+ {"name":"DOG K",        "file":"frames/doghouse_60.png","box":[1690,647,132,121]},
+ {"name":"DOG A_red",    "file":"frames/doghouse_60.png","box":[1160,300,150,150]},
+ {"name":"DOG 10_green", "file":"frames/doghouse_60.png","box":[1210,830,180,140]},
+ {"name":"GOO hex",      "file":"frames/goo_b70.png","box":[650,350,130,130]},
+ {"name":"GOO ring",     "file":"frames/goo_b70.png","box":[1196,329,175,154]},
+ {"name":"GOO diamond",  "file":"frames/goo_b70.png","box":[1130,150,150,150]}
+]

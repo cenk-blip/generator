@@ -1,0 +1,6 @@
+[
+ {"name":"sym_tomato","file":"ws/ws_30.png","box":[668,515,258,200],"thr":22},
+ {"name":"sym_K","file":"ws/ws_30.png","box":[450,520,200,200],"thr":22},
+ {"name":"sym_corn","file":"ws/ws_30.png","box":[1180,295,240,185],"thr":22},
+ {"name":"sym_can","file":"ws/ws_30.png","box":[925,230,250,210],"thr":22}
+]
